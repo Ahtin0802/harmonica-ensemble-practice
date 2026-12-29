@@ -1,0 +1,8 @@
+# 公開儲存庫排除受版權保護之原譜 PDF 與商業/私人錄音 MP3
+*.pdf
+*.mp3
+
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
